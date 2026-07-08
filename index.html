@@ -161,11 +161,6 @@
       color: #05131f;
     }
     .btn-primary:hover { transform: scale(1.02); opacity: .9; }
-    .btn-secondary {
-      background: rgba(255, 255, 255, .06);
-      color: var(--text);
-    }
-    .btn-secondary:hover { background: rgba(255, 255, 255, .12); }
     .stats-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -423,73 +418,34 @@
       display: inline-block;
     }
 
-    /* ========== RESPONSIVE BREAKPOINTS ========== */
-
-    /* Tablets & small laptops */
     @media (max-width: 1024px) {
-      .hero-grid {
-        grid-template-columns: 1fr;
-        gap: 20px;
-      }
-      .stats-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .toolbar {
-        grid-template-columns: 1fr 1fr;
-      }
-      .results-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
+      .hero-grid { grid-template-columns: 1fr; gap: 20px; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .toolbar { grid-template-columns: 1fr 1fr; }
+      .results-grid { grid-template-columns: repeat(2, 1fr); }
     }
 
-    /* Mobile landscape & tablets */
     @media (max-width: 820px) {
       .wrap { width: min(var(--max), calc(100% - 24px)); }
-      .topbar .inner {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      .toplinks {
-        width: 100%;
-        justify-content: flex-start;
-      }
+      .topbar .inner { flex-direction: column; align-items: flex-start; }
+      .toplinks { width: 100%; justify-content: flex-start; }
       .hero-card { padding: 24px; }
       .hero-card::before { width: 180px; height: 180px; }
       h1 { font-size: 32px; }
       .hero p { font-size: 15px; }
       .stat { min-height: 120px; padding: 18px; }
       .stat .value { font-size: 28px; }
-      .toolbar {
-        grid-template-columns: 1fr 1fr;
-        padding: 16px;
-        gap: 10px;
-      }
-      .results-grid {
-        grid-template-columns: 1fr;
-        padding: 0 16px 16px;
-        gap: 14px;
-      }
+      .toolbar { grid-template-columns: 1fr 1fr; padding: 16px; gap: 10px; }
+      .results-grid { grid-template-columns: 1fr; padding: 0 16px 16px; gap: 14px; }
       .company-card { padding: 18px; }
       .company-top h3 { font-size: 20px; }
       .company-meta { grid-template-columns: 1fr; }
-      .directory-meta {
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 0 16px 14px;
-        font-size: 13px;
-      }
+      .directory-meta { flex-direction: column; align-items: flex-start; padding: 0 16px 14px; font-size: 13px; }
       .section-head { padding: 18px 16px 0 !important; }
-      .about-author {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-        padding: 20px;
-      }
-      .about-author .bio .role { margin-bottom: 8px; }
+      .about-author { flex-direction: column; align-items: center; text-align: center; padding: 20px; }
       .serial { min-width: 44px; height: 44px; font-size: 14px; }
     }
 
-    /* Mobile phones */
     @media (max-width: 480px) {
       .wrap { width: min(var(--max), calc(100% - 16px)); }
       .topbar .inner { padding: 12px 0; }
@@ -502,54 +458,22 @@
       .hero p { font-size: 14px; line-height: 1.6; }
       .eyebrow { font-size: 11px; padding: 6px 12px; }
       .cta-row .btn { padding: 12px 14px; font-size: 13px; width: 100%; justify-content: center; }
-      .stats-grid {
-        grid-template-columns: 1fr 1fr;
-        gap: 10px;
-      }
-      .stat {
-        min-height: 100px;
-        padding: 14px;
-        border-radius: 16px;
-      }
+      .stats-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+      .stat { min-height: 100px; padding: 14px; border-radius: 16px; }
       .stat .value { font-size: 24px; }
       .stat .label { font-size: 12px; }
       .stat .sub { font-size: 11px; }
       .section { padding: 12px 0; }
       .section-head h2 { font-size: 22px; }
       .section-head p { font-size: 14px; }
-      .toolbar {
-        grid-template-columns: 1fr;
-        padding: 12px;
-        gap: 8px;
-      }
-      .input, .select {
-        padding: 12px 14px;
-        font-size: 13px;
-      }
-      .directory-meta {
-        padding: 0 12px 12px;
-        font-size: 12px;
-      }
-      .results-grid {
-        padding: 0 12px 12px;
-        gap: 12px;
-      }
-      .company-card {
-        padding: 14px;
-        gap: 12px;
-        border-radius: 16px;
-      }
-      .company-top {
-        flex-direction: column;
-        gap: 10px;
-      }
+      .toolbar { grid-template-columns: 1fr; padding: 12px; gap: 8px; }
+      .input, .select { padding: 12px 14px; font-size: 13px; }
+      .directory-meta { padding: 0 12px 12px; font-size: 12px; }
+      .results-grid { padding: 0 12px 12px; gap: 12px; }
+      .company-card { padding: 14px; gap: 12px; border-radius: 16px; }
+      .company-top { flex-direction: column; gap: 10px; }
       .company-top h3 { font-size: 18px; margin: 0; }
-      .serial {
-        min-width: 38px;
-        height: 38px;
-        font-size: 12px;
-        align-self: flex-start;
-      }
+      .serial { min-width: 38px; height: 38px; font-size: 12px; align-self: flex-start; }
       .company-meta { grid-template-columns: 1fr; gap: 8px; }
       .mini { padding: 10px; }
       .mini .k { font-size: 10px; }
@@ -569,7 +493,6 @@
       .chip { font-size: 11px; padding: 6px 10px; }
     }
 
-    /* Very small phones */
     @media (max-width: 360px) {
       .stats-grid { grid-template-columns: 1fr; }
       .brand-text { font-size: 14px; }
@@ -597,7 +520,6 @@
   </div>
 </header>
 <main>
-  <!-- HERO -->
   <section class="hero" id="overview">
     <div class="wrap hero-grid">
       <div class="glass hero-card">
@@ -640,7 +562,6 @@
     </div>
   </section>
 
-  <!-- DIRECTORY -->
   <section class="section" id="directory">
     <div class="wrap glass">
       <div class="section-head" style="padding:26px 20px 0;">
@@ -664,7 +585,6 @@
     </div>
   </section>
 
-  <!-- ABOUT / AUTHOR -->
   <section class="section">
     <div class="wrap">
       <div class="about-author glass">
@@ -695,7 +615,66 @@
 </footer>
 
 <script>
-const companies = [{"no":1,"name":"SMI SOFT Technologies","slug":"smi-soft-technologies","category":"ERP / Enterprise Software","segment":"Business Software","rating":5.0,"reviews":366,"address":"51 Yasir St, Saeed Colony, Nasar Ullah Khan Town (Alternative: Office 37, 1st Floor, Kohinoor One Plaza, Jaranwala Rd)","websites":["smisoft.pk"],"emails":["idreeskazmi@gmail.com"],"phones":[{"label":"Phone","value":"+92 321 9664258"}],"special":["Key Contact: Syed Muhammad Idrees"],"notes":[]},{"no":4,"name":"WebExpert Soft","slug":"webexpert-soft","category":"Web Development","segment":"Web Development","rating":5.0,"reviews":112,"address":"Street #2, Hajvery Town, Faisalabad","websites":["webexpertsoft.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},{"no":7,"name":"AdiTech Software Solution PVT LTD","slug":"aditech-software-solution-pvt-ltd","category":"Custom Software / Digital Marketing","segment":"Digital Marketing","rating":5.0,"reviews":98,"address":"4th Floor, Ibrahim Trade Center, near Clock Tower","websites":["aditech.pk"],"emails":[],"phones":[],"special":["Contact: Localized site channels"],"notes":["Note: Distinct from Polish/Spanish namesakes "]},{"no":10,"name":"DevTech Professionals","slug":"devtech-professionals","category":"Software Dev & SEO","segment":"Digital Marketing","rating":5.0,"reviews":48,"address":"Kohinoor Plaza 1, 2nd Floor, Office 86, Kohinoor City","websites":["devtechprofessionals.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},{"no":53,"name":"Sahar Content Digital Marketing Agency","slug":"sahar-content-digital-marketing-agency","category":"Digital / Content Agency","segment":"Digital Marketing","rating":5.0,"reviews":35,"address":"House P 886/8 Street No 1, Hajvery Town (Alternative: Sargodha road, House no#p, 886/8 Street No 1)","websites":["saharcontent.com"],"emails":[],"phones":[{"label":"Phone/WhatsApp","value":"+92 315 7678607"}],"special":["Also listed with a Facebook profile"],"notes":[]},{"no":15,"name":"Dtek Solutions","slug":"dtek-solutions","category":"Software Development","segment":"Software Development","rating":5.0,"reviews":29,"address":"3rd Floor, Hamza Plaza, Kohinoor City","websites":["dteksolutions.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},{"no":17,"name":"SAR ZONE","slug":"sar-zone","category":"Software House & Automation","segment":"Software Development","rating":5.0,"reviews":24,"address":"21-W Lower Canal Green, Block W Madina Town","websites":["sarzone.com","sarzone.pk"],"emails":["info@sarzone.com"],"phones":[{"label":"Phone","value":"+92 341 1111727"}],"special":[],"notes":[]},{"no":52,"name":"Climber Digital Agency","slug":"climber-digital-agency","category":"Digital Marketing Agency","segment":"Digital Marketing","rating":5.0,"reviews":22,"address":"Office No 54, Ground Floor, Mall, People's Colony No 1 (Alternative: Office No 54, Ground Floor, Mall of D Ground)","websites":["climberdigital.com"],"emails":[],"phones":[{"label":"Phone","value":"+92 304 4906660"}],"special":[],"notes":[]},{"no":23,"name":"Insteva","slug":"insteva","category":"Digital Marketing & IT","segment":"Digital Marketing","rating":5.0,"reviews":20,"address":"Office #047, 1st Floor, Misaq Ul Mall, Lahore-Fsd Rd","websites":["insteva.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},{"no":22,"name":"Solinovation","slug":"solinovation","category":"Mobile App & IT Solutions","segment":"Web & Mobile Development","rating":5.0,"reviews":18,"address":"Office No 52, 1st Floor, Kohinoor 1 Plaza, Jaranwala Rd","websites":["solinovation.com"],"emails":["info@solinovation.com"],"phones":[],"special":[],"notes":[]},{"no":48,"name":"shwebsoft","slug":"shwebsoft","category":"Web Dev & Digital Marketing","segment":"Digital Marketing","rating":5.0,"reviews":17,"address":"Santpura Street, Imam Bargah Rd, Dhobi Ghat","websites":["shwebsoft.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},{"no":20,"name":"Invictus Solutions (Pvt.) Ltd","slug":"invictus-solutions-pvt-ltd","category":"Software, Web & Mobile","segment":"Web & Mobile Development","rating":5.0,"reviews":16,"address":"101 Regency Arcade, Mall Road, Faisalabad","websites":["invictussolutions.co"],"emails":[],"phones":[],"special":["Contact: Stealth Profile"],"notes":["Note: Distinct from Canadian invict.ca "]},{"no":47,"name":"ADZIV DIGITAL (PVT.) LTD","slug":"adziv-digital-pvt-ltd","category":"Digital Marketing & Web Dev","segment":"Digital Marketing","rating":5.0,"reviews":16,"address":"1st Floor, Kohinoor One Plaza, Jaranwala Rd","websites":["adziv.com","adzivdigital.com"],"emails":[],"phones":[{"label":"Phone (UK)","value":"+44 7537 174171"}],"special":["Founded Year: 2016"],"notes":[]},{"no":39,"name":"Qbatch","slug":"qbatch","category":"Software Development","segment":"Software Development","rating":5.0,"reviews":10,"address":"Sitara Techno Park, Main E Canal Expy","websites":["qbatch.com"],"emails":["contact@qbatch.com"],"phones":[{"label":"Phone","value":"+1 737-377-2428"}],"special":["US HQ: 1309 Coffeen Ave STE 1200, Sheridan, WY"],"notes":[]},{"no":54,"name":"MAAR Digital Marketing Agency","slug":"maar-digital-marketing-agency","category":"Digital Marketing Agency","segment":"Digital Marketing","rating":5.0,"reviews":10,"address":"Chenab Market, Susan Road, Block X Madina Town","websites":["maardigital.com"],"emails":[],"phones":[],"special":["Contact: Stealth Profile"],"notes":[]},{"no":25,"name":"Sumsols Technologies","slug":"sumsols-technologies","category":"Web, Mobile & API Development","segment":"Web & Mobile Development","rating":5.0,"reviews":9,"address":"4th Floor, Kohinoor Plaza, Jaranwala Rd","websites":["sumsols.com"],"emails":[],"phones":[],"special":["Contact: Direct careers channels"],"notes":[]},{"no":34,"name":"TOPSOL Innovative Solutions","slug":"topsol-innovative-solutions","category":"Software Development","segment":"Software Development","rating":5.0,"reviews":3,"address":"2nd Floor, Sitara Techno Park, E Canal Rd","websites":["topsol.org","topsol.pk"],"emails":["info@topsol.org"],"phones":[{"label":"Phone","value":"(041) 855 7244"}],"special":[],"notes":[]},{"no":38,"name":"DevPumas","slug":"devpumas","category":"Web, SaaS & AI Apps","segment":"Emerging Tech","rating":5.0,"reviews":3,"address":"2nd Floor, Sitara Techno Park, E Canal Rd","websites":["devpumas.com"],"emails":[],"phones":[{"label":"Phone (PK)","value":"+92 339 4143776"}],"special":["Canada Office: 6660 Kennedy Rd, Mississauga, ON"],"notes":[]},{"no":56,"name":"Wordpress Geza","slug":"wordpress-geza","category":"WordPress Development","segment":"Software Development","rating":5.0,"reviews":3,"address":"Plaza no 2, W Canal Rd, Civic Center","websites":["wordpressgeza.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},{"no":58,"name":"Provident Group of IT Solutions","slug":"provident-group-of-it-solutions","category":"IT Solutions","segment":"Software Development","rating":5.0,"reviews":3,"address":"Susan Road, Block Z Madina Town","websites":["providentgroup.pk"],"emails":[],"phones":[],"special":["Contact: Localized site channels"],"notes":["Note: Distinct from US financial namesakes "]},{"no":36,"name":"Innoxitech","slug":"innoxitech","category":"Software Development","segment":"Software Development","rating":5.0,"reviews":2,"address":"Ground Floor, Sitara Techno Park, Canal Expy","websites":["innoxitech.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},{"no":37,"name":"CodeYard LLP","slug":"codeyard-llp","category":"Software Development","segment":"Software Development","rating":5.0,"reviews":2,"address":"2nd Floor, Sitara Techno Park, Canal Expy","websites":["codeyard.app","codeyard.co"],"emails":["sales@codeyard.app"],"phones":[{"label":"Phone (US)","value":"+1 307 204 7903"},{"label":"Phone (UK)","value":"+44 7519 183 154"}],"special":[],"notes":[]},{"no":3,"name":"Attari Developers","slug":"attari-developers","category":"Web Dev / POS / Marketing","segment":"Business Software","rating":4.9,"reviews":214,"address":"05, Block A, Faisalabad","websites":["attaridevelopers.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},{"no":51,"name":"Graphtick","slug":"graphtick","category":"Digital / Design Agency","segment":"Digital Marketing","rating":4.9,"reviews":158,"address":"Pearl City, Sargodha Rd, Canal Block Shadman Town","websites":["graphtick.com"],"emails":["Info@graphtick.com","studio@graphtick.com","graphtickfreelance@gmail.com"],"phones":[{"label":"Phone","value":"+92 314 4440340"},{"label":"Phone","value":"+92 325 0340340"}],"special":[],"notes":[]},{"no":49,"name":"Search Berg Digital","slug":"search-berg-digital","category":"Digital Marketing Agency","segment":"Digital Marketing","rating":4.9,"reviews":48,"address":"W Canal Rd, Mansoorabad, Faisalabad","websites":["searchberg.com"],"emails":[],"phones":[{"label":"Phone (US Toll-Free)","value":"855-444-4777"},{"label":"Phone (Alternative)","value":"332-234-9404"}],"special":[],"notes":[]},{"no":14,"name":"Webmicron","slug":"webmicron","category":"eCommerce & Web Development","segment":"Web Development","rating":4.9,"reviews":29,"address":"Office #76, Kohinoor One Plaza, Jaranwala Rd","websites":["webmicron.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},{"no":31,"name":"Multi-Techno ERP Solutions","slug":"multi-techno-erp-solutions","category":"ERP Systems","segment":"Business Software","rating":4.9,"reviews":22,"address":"Office #100-101, 2nd Floor, Kohinoor 1, Hamayon Town","websites":["multi-techno.com"],"emails":[],"phones":[],"special":["Contact: Stealth Profile"],"notes":[]},{"no":24,"name":"Dev House","slug":"dev-house","category":"iOS, Android & Custom Software","segment":"Web & Mobile Development","rating":4.9,"reviews":18,"address":"7th Floor, Burj ul Kuwait Plaza, Jaranwala Rd","websites":["devhouse.pk"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},{"no":43,"name":"FNF Group","slug":"fnf-group","category":"eCommerce, Web & ERP","segment":"Business Software","rating":4.9,"reviews":10,"address":"P 390, Block G Gulistan Colony, Faisalabad (Alternative: Commercial Center University Town)","websites":["fnfgc.com","fnfgroup.pk"],"emails":["faizanpak356@gmail.com"],"phones":[{"label":"Phone","value":"0302 0010222"}],"special":[],"notes":[]},{"no":55,"name":"ZAKZ Digital Marketing Agency","slug":"zakz-digital-marketing-agency","category":"Digital Marketing Agency","segment":"Digital Marketing","rating":4.9,"reviews":9,"address":"Sargodha Rd, Canal Block Shadman Town (Alternative: Muslim Town, Block-B, Masjid Road)","websites":["zakzdigital.com"],"emails":[],"phones":[{"label":"Phone","value":"+92 320 840xxxx"}],"special":[],"notes":[]},{"no":2,"name":"DIGITALSOFTS","slug":"digitalsofts","category":"Enterprise Software","segment":"Business Software","rating":4.8,"reviews":285,"address":"Sitara Techno Park, Canal Expy, People's Colony","websites":["digitalsofts.com"],"emails":["dc@digitalsofts.com","info@digitalsofts.com"],"phones":[{"label":"Phone (US)","value":"+1 508-776-6555"},{"label":"Phone (UK)","value":"+44 7446 448889"}],"special":[],"notes":[]},{"no":8,"name":"TechloSet Solutions","slug":"techloset-solutions","category":"AI, Web & Mobile Dev","segment":"Emerging Tech","rating":4.8,"reviews":52,"address":"P681 W Canal Rd, Amin Town, Faisalabad","websites":["techloset.com"],"emails":[],"phones":[{"label":"Phone (Landline)","value":"+92 41 8750005"},{"label":"Phone (WhatsApp)","value":"+92 327 8750005"},{"label":"Phone (US)","value":"+1 (916) 822 7374"}],"special":[],"notes":[]},{"no":46,"name":"WebTech Solutions","slug":"webtech-solutions","category":"SEO & Digital Marketing","segment":"Digital Marketing","rating":4.8,"reviews":32,"address":"Office #11, 2nd Floor, Kohinoor 1 Plaza, Jaranwala Rd","websites":["webtechsolution.org","webtechsolutions.pk"],"emails":["info@webtechsolution.org"],"phones":[],"special":[],"notes":[]},{"no":50,"name":"Ranking Curve Digital Agency","slug":"ranking-curve-digital-agency","category":"Digital Marketing Agency","segment":"Digital Marketing","rating":4.8,"reviews":31,"address":"Centre Point Plaza, Kohinoor City","websites":["rankingcurve.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},{"no":13,"name":"iTech Systems PVT. LTD","slug":"itech-systems-pvt-ltd","category":"Inventory, POS & Web","segment":"Business Software","rating":4.8,"reviews":29,"address":"2nd Floor, Mall of Faisalabad, Kashmir Bridge (Alternative: 2nd Floor, Mall of Faisalabad, 208 Road)","websites":["visititech.com","itechsystems.com.pk"],"emails":["info@visititech.com"],"phones":[{"label":"Phone","value":"+92 41 5383600"}],"special":[],"notes":[]},{"no":42,"name":"Smash Code","slug":"smash-code","category":"Web & App Development","segment":"Web & Mobile Development","rating":4.8,"reviews":15,"address":"Ghokaal Darbaar Street, Ghokhowal, Faisalabad","websites":["smashcode.dev"],"emails":["smashcode.dev@gmail.com"],"phones":[{"label":"Phone/WhatsApp","value":"+92 307 1991737"}],"special":[],"notes":[]},{"no":16,"name":"Seerox","slug":"seerox","category":"Web Design & Development","segment":"Web Development","rating":4.7,"reviews":24,"address":"Sumble Chowk, Railway Crossing, Sanat Singh Rd, Hajjiabad","websites":["seerox.com"],"emails":["info@seerox.com"],"phones":[{"label":"Phone/WhatsApp","value":"+92 305-666-6220"}],"special":[],"notes":[]},{"no":28,"name":"Elpha Tech IT Solutions","slug":"elpha-tech-it-solutions","category":"IT Solutions","segment":"Software Development","rating":4.7,"reviews":22,"address":"2nd Floor, Mall off People's Colony (Alternative: harrian wala chowk, Office #1, 2nd floor)","websites":["elphatech.com"],"emails":[],"phones":[{"label":"Phone","value":"+92 309 5145216"}],"special":[],"notes":[]},{"no":5,"name":"The Optimum Tech","slug":"the-optimum-tech","category":"Web, Software & Mobile Dev","segment":"Web & Mobile Development","rating":4.6,"reviews":114,"address":"1st Floor, Gourmet Bakers, 25-A Main Blvd, Batala Colony","websites":["theoptimumtech.com"],"emails":["optimumtechseo@gmail.com"],"phones":[{"label":"Phone (PK)","value":"+92 302 6650909"},{"label":"Phone (UK)","value":"+44 7393 458438"}],"special":[],"notes":[]},{"no":6,"name":"Content Arcade (Pvt.) Ltd.","slug":"content-arcade-pvt-ltd","category":"iOS, Android & Web","segment":"Web & Mobile Development","rating":4.6,"reviews":96,"address":"Office #180-183, Regent Mall, D Ground, People's Colony","websites":["contentarcade.com"],"emails":[],"phones":[{"label":"Phone","value":"+92 41 8739015"}],"special":[],"notes":[]},{"no":12,"name":"CGit Software House & Institute","slug":"cgit-software-house-institute","category":"Software Dev & Training","segment":"Emerging Tech","rating":4.6,"reviews":91,"address":"Hakeem Sultan Ahmad Dawoodi Rd, D Ground, People's Colony (Alternative: 19-D, Shami Plaza, Peoples Colony)","websites":["cgit.pk"],"emails":["info@cgit.pk","inquiry@cgit.pk"],"phones":[{"label":"Phone/WhatsApp (PK)","value":"+92 322 6224202"},{"label":"Phone (US)","value":"+1 (224) 384-1657"}],"special":[],"notes":[]},{"no":9,"name":"FISTA SOLUTIONS (Pvt.) Ltd.","slug":"fista-solutions-pvt-ltd","category":"MERN Stack, IoT, Web Dev","segment":"Emerging Tech","rating":4.6,"reviews":50,"address":"ST Plaza, 3rd Floor, Kohinoor City","websites":["fistasolutions.com"],"emails":["privacy@fista.dev","legal@fista.dev"],"phones":[],"special":[],"notes":[]},{"no":21,"name":"AZM Technologies","slug":"azm-technologies","category":"Web Dev & Digital Marketing","segment":"Digital Marketing","rating":4.6,"reviews":27,"address":"Office 203, City Mall, D Block, People's Colony","websites":["azmtech.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},{"no":19,"name":"DS Technologies (Pvt.) Limited","slug":"ds-technologies-pvt-limited","category":"Web, Mobile & Software Dev","segment":"Web & Mobile Development","rating":4.6,"reviews":25,"address":"P 12 Chandni Street, Shadman Colony, Muhammad Nagar (Alternative: P-77-A, Street #2, Officer Colony #1)","websites":["digitalsolutions.com.pk","dstechnologies.pk"],"emails":["info@digitalsolutions.com.pk","athar@digitalsolutions.com.pk"],"phones":[{"label":"Phone","value":"+92 321 6677993"}],"special":["Key Contact: Muhammad Athar Rasool"],"notes":[]},{"no":27,"name":"PakITDev","slug":"pakitdev","category":"Web & Software Development","segment":"Web Development","rating":4.6,"reviews":19,"address":"Main Bazar 30 Feet, Nishatabad, Faisalabad","websites":["pakitdev.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},{"no":29,"name":"Naxtech","slug":"naxtech","category":"Web & App Development","segment":"Web & Mobile Development","rating":4.6,"reviews":8,"address":"House 342, Block B Gulistan Colony, Faisalabad","websites":["naxtech.com"],"emails":["contact@naxtech.com"],"phones":[{"label":"Phone (UK)","value":"+44 (0)1189 481 977"}],"special":[],"notes":[]},{"no":32,"name":"Journey Online Software House","slug":"journey-online-software-house","category":"Accounting & Travel Software","segment":"Business Software","rating":4.5,"reviews":39,"address":"Ground Floor, Majeed Plaza, E Canal Rd, Al-Hamra Town","websites":["journeyonline.pk"],"emails":["info@journeyonline.pk"],"phones":[{"label":"Phone","value":"+92 310 0007901"}],"special":[],"notes":[]},{"no":30,"name":"Hive Technologies","slug":"hive-technologies","category":"Web Development & SEO","segment":"Digital Marketing","rating":4.5,"reviews":11,"address":"Office No. 105, Kohinoor Plaza, Jaranwala Rd","websites":["hivetechnologies.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":["Note: Distinct from Abu Dhabi/Canada profiles "]},{"no":41,"name":"Haertech","slug":"haertech","category":"Software & Mobile Apps","segment":"Web & Mobile Development","rating":4.5,"reviews":2,"address":"2nd Floor, Gourmet Bakers, 25-A Main Blvd, Batala Colony","websites":["haertech.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},{"no":26,"name":"AppHill","slug":"apphill","category":"Business & Accounting Software","segment":"Business Software","rating":4.4,"reviews":27,"address":"P-44, Gulshan E Rafiq, Faisalabad","websites":["apphillonline.com","apphill.com"],"emails":["info@apphill.pk","support@apphill.pk","queries@apphill.pk"],"phones":[{"label":"Phone","value":"+92 322 2322245"},{"label":"Phone","value":"+92 322 2292922"}],"special":[],"notes":[]},{"no":11,"name":"Enzipe","slug":"enzipe","category":"Software & SEO Services","segment":"Digital Marketing","rating":4.3,"reviews":56,"address":"HR Tower, College Rd, Kohinoor City (Alternative: HR Tower, 1st Floor, Kohinoor Rd)","websites":["enzipe.com"],"emails":["support@enzipe.com","engrahmadsattar@gmail.com"],"phones":[{"label":"Phone (PK)","value":"+92 315 4109935"},{"label":"Phone (PK)","value":"+92 307 4852662"},{"label":"Phone (UK)","value":"+44 7441 426417"}],"special":[],"notes":[]},{"no":35,"name":"THREE ARROWS","slug":"three-arrows","category":"MERN Stack & Web Dev","segment":"Web Development","rating":4.1,"reviews":10,"address":"2nd Floor, Sitara Techno Park, E Canal Rd","websites":["threearrows.pk"],"emails":[],"phones":[],"special":["Contact: Specialized project channels"],"notes":["Note: Distinct from US electronics firm "]},{"no":18,"name":"Smartan Solver Software House","slug":"smartan-solver-software-house","category":"POS, Robotics & IoT","segment":"Business Software","rating":4.0,"reviews":25,"address":"Susan Road, near UBL Bank, Block Z Madina Town","websites":["smartansolver.com"],"emails":[],"phones":[],"special":["Contact: Stealth Profile"],"notes":[]},{"no":40,"name":"hi5 Corporation","slug":"hi5-corporation","category":"Software & Mobile Apps","segment":"Web & Mobile Development","rating":4.0,"reviews":1,"address":"Plot 343 D Ground, Block B People's Colony","websites":["hi5corp.com"],"emails":[],"phones":[],"special":["Contact: Stealth Profile"],"notes":[]},{"no":33,"name":"IT Empire Software House","slug":"it-empire-software-house","category":"Android, iOS & Web","segment":"Web & Mobile Development","rating":3.9,"reviews":51,"address":"Software Technology Park, Canal Expy, People's Colony (Alternative: First Floor Software Technology Park)","websites":["itempire.net","itempire.com.pk"],"emails":[],"phones":[{"label":"Phone (PK)","value":"+92 3 111 222 783"},{"label":"Phone (Dubai)","value":"+971-55-398-6055"},{"label":"Phone (UK)","value":"+44 7588 799432"},{"label":"Phone (AUS)","value":"+61 407 348 558"}],"special":[],"notes":[]},{"no":44,"name":"Soft Bridge","slug":"soft-bridge","category":"Cloud Business Software","segment":"Business Software","rating":3.8,"reviews":5,"address":"Office No 96, 2nd Floor, Kohinoor 1 Plaza, Jaranwala Rd","websites":["softbridge.pk","softbridge.com.pk"],"emails":["info@softbridge.pk"],"phones":[{"label":"Phone","value":"+92 300 6627772"},{"label":"Phone","value":"+92 300 866 1578"}],"special":["Key Contact: Rana Abid Hussain"],"notes":[]},{"no":45,"name":"Expert Soft","slug":"expert-soft","category":"Web & Software Dev","segment":"Web Development","rating":3.7,"reviews":11,"address":"Chaudhary Arcade, Regency Rd, Faisalabad","websites":["expertsoft.pk"],"emails":[],"phones":[{"label":"Phone/WhatsApp","value":"+92 332 999 8805"},{"label":"Phone/WhatsApp","value":"+92 313 999 8805"}],"special":[],"notes":[]},{"no":57,"name":"IT Solutions Pvt Ltd","slug":"it-solutions-pvt-ltd","category":"IT Solutions","segment":"Software Development","rating":3.0,"reviews":1,"address":"Lari Ada, Faisalabad","websites":[],"emails":[],"phones":[],"special":["Contact: Localized storefront storefront, no digital index"],"notes":["Note: Distinct from Okara/Kot Momin companies "]}];
+const companies = [
+  {"no":1,"name":"SMI SOFT Technologies","slug":"smi-soft-technologies","category":"ERP / Enterprise Software","segment":"Business Software","rating":5.0,"reviews":366,"address":"51 Yasir St, Saeed Colony, Nasar Ullah Khan Town","websites":["smisoft.pk"],"emails":["idreeskazmi@gmail.com"],"phones":[{"label":"Phone","value":"+92 321 9664258"}],"special":["Key Contact: Syed Muhammad Idrees"],"notes":[]},
+  {"no":4,"name":"WebExpert Soft","slug":"webexpert-soft","category":"Web Development","segment":"Web Development","rating":5.0,"reviews":112,"address":"Street #2, Hajvery Town, Faisalabad","websites":["webexpertsoft.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},
+  {"no":7,"name":"AdiTech Software Solution PVT LTD","slug":"aditech-software-solution-pvt-ltd","category":"Custom Software / Digital Marketing","segment":"Digital Marketing","rating":5.0,"reviews":98,"address":"4th Floor, Ibrahim Trade Center, near Clock Tower","websites":["aditech.pk"],"emails":[],"phones":[],"special":["Contact: Localized site channels"],"notes":["Note: Distinct from Polish/Spanish namesakes "]},
+  {"no":10,"name":"DevTech Professionals","slug":"devtech-professionals","category":"Software Dev & SEO","segment":"Digital Marketing","rating":5.0,"reviews":48,"address":"Kohinoor Plaza 1, 2nd Floor, Office 86, Kohinoor City","websites":["devtechprofessionals.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},
+  {"no":53,"name":"Sahar Content Digital Marketing Agency","slug":"sahar-content-digital-marketing-agency","category":"Digital / Content Agency","segment":"Digital Marketing","rating":5.0,"reviews":35,"address":"House P 886/8 Street No 1, Hajvery Town","websites":["saharcontent.com"],"emails":[],"phones":[{"label":"Phone/WhatsApp","value":"+92 315 7678607"}],"special":["Also listed with a Facebook profile"],"notes":[]},
+  {"no":15,"name":"Dtek Solutions","slug":"dtek-solutions","category":"Software Development","segment":"Software Development","rating":5.0,"reviews":29,"address":"3rd Floor, Hamza Plaza, Kohinoor City","websites":["dteksolutions.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},
+  {"no":17,"name":"SAR ZONE","slug":"sar-zone","category":"Software House & Automation","segment":"Software Development","rating":5.0,"reviews":24,"address":"21-W Lower Canal Green, Block W Madina Town","websites":["sarzone.com","sarzone.pk"],"emails":["info@sarzone.com"],"phones":[{"label":"Phone","value":"+92 341 1111727"}],"special":[],"notes":[]},
+  {"no":52,"name":"Climber Digital Agency","slug":"climber-digital-agency","category":"Digital Marketing Agency","segment":"Digital Marketing","rating":5.0,"reviews":22,"address":"Office No 54, Ground Floor, Mall, People's Colony No 1","websites":["climberdigital.com"],"emails":[],"phones":[{"label":"Phone","value":"+92 304 4906660"}],"special":[],"notes":[]},
+  {"no":23,"name":"Insteva","slug":"insteva","category":"Digital Marketing & IT","segment":"Digital Marketing","rating":5.0,"reviews":20,"address":"Office #047, 1st Floor, Misaq Ul Mall, Lahore-Fsd Rd","websites":["insteva.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},
+  {"no":22,"name":"Solinovation","slug":"solinovation","category":"Mobile App & IT Solutions","segment":"Web & Mobile Development","rating":5.0,"reviews":18,"address":"Office No 52, 1st Floor, Kohinoor 1 Plaza, Jaranwala Rd","websites":["solinovation.com"],"emails":["info@solinovation.com"],"phones":[],"special":[],"notes":[]},
+  {"no":48,"name":"shwebsoft","slug":"shwebsoft","category":"Web Dev & Digital Marketing","segment":"Digital Marketing","rating":5.0,"reviews":17,"address":"Santpura Street, Imam Bargah Rd, Dhobi Ghat","websites":["shwebsoft.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},
+  {"no":20,"name":"Invictus Solutions (Pvt.) Ltd","slug":"invictus-solutions-pvt-ltd","category":"Software, Web & Mobile","segment":"Web & Mobile Development","rating":5.0,"reviews":16,"address":"101 Regency Arcade, Mall Road, Faisalabad","websites":["invictussolutions.co"],"emails":[],"phones":[],"special":["Contact: Stealth Profile"],"notes":["Note: Distinct from Canadian invict.ca "]},
+  {"no":47,"name":"ADZIV DIGITAL (PVT.) LTD","slug":"adziv-digital-pvt-ltd","category":"Digital Marketing & Web Dev","segment":"Digital Marketing","rating":5.0,"reviews":16,"address":"1st Floor, Kohinoor One Plaza, Jaranwala Rd","websites":["adziv.com","adzivdigital.com"],"emails":[],"phones":[{"label":"Phone (UK)","value":"+44 7537 174171"}],"special":["Founded Year: 2016"],"notes":[]},
+  {"no":39,"name":"Qbatch","slug":"qbatch","category":"Software Development","segment":"Software Development","rating":5.0,"reviews":10,"address":"Sitara Techno Park, Main E Canal Expy","websites":["qbatch.com"],"emails":["contact@qbatch.com"],"phones":[{"label":"Phone","value":"+1 737-377-2428"}],"special":["US HQ: 1309 Coffeen Ave STE 1200, Sheridan, WY"],"notes":[]},
+  {"no":54,"name":"MAAR Digital Marketing Agency","slug":"maar-digital-marketing-agency","category":"Digital Marketing Agency","segment":"Digital Marketing","rating":5.0,"reviews":10,"address":"Chenab Market, Susan Road, Block X Madina Town","websites":["maardigital.com"],"emails":[],"phones":[],"special":["Contact: Stealth Profile"],"notes":[]},
+  {"no":25,"name":"Sumsols Technologies","slug":"sumsols-technologies","category":"Web, Mobile & API Development","segment":"Web & Mobile Development","rating":5.0,"reviews":9,"address":"4th Floor, Kohinoor Plaza, Jaranwala Rd","websites":["sumsols.com"],"emails":[],"phones":[],"special":["Contact: Direct careers channels"],"notes":[]},
+  {"no":34,"name":"TOPSOL Innovative Solutions","slug":"topsol-innovative-solutions","category":"Software Development","segment":"Software Development","rating":5.0,"reviews":3,"address":"2nd Floor, Sitara Techno Park, E Canal Rd","websites":["topsol.org","topsol.pk"],"emails":["info@topsol.org"],"phones":[{"label":"Phone","value":"(041) 855 7244"}],"special":[],"notes":[]},
+  {"no":38,"name":"DevPumas","slug":"devpumas","category":"Web, SaaS & AI Apps","segment":"Emerging Tech","rating":5.0,"reviews":3,"address":"2nd Floor, Sitara Techno Park, E Canal Rd","websites":["devpumas.com"],"emails":[],"phones":[{"label":"Phone (PK)","value":"+92 339 4143776"}],"special":["Canada Office: 6660 Kennedy Rd, Mississauga, ON"],"notes":[]},
+  {"no":56,"name":"Wordpress Geza","slug":"wordpress-geza","category":"WordPress Development","segment":"Software Development","rating":5.0,"reviews":3,"address":"Plaza no 2, W Canal Rd, Civic Center","websites":["wordpressgeza.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},
+  {"no":58,"name":"Provident Group of IT Solutions","slug":"provident-group-of-it-solutions","category":"IT Solutions","segment":"Software Development","rating":5.0,"reviews":3,"address":"Susan Road, Block Z Madina Town","websites":["providentgroup.pk"],"emails":[],"phones":[],"special":["Contact: Localized site channels"],"notes":["Note: Distinct from US financial namesakes "]},
+  {"no":36,"name":"Innoxitech","slug":"innoxitech","category":"Software Development","segment":"Software Development","rating":5.0,"reviews":2,"address":"Ground Floor, Sitara Techno Park, Canal Expy","websites":["innoxitech.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},
+  {"no":37,"name":"CodeYard LLP","slug":"codeyard-llp","category":"Software Development","segment":"Software Development","rating":5.0,"reviews":2,"address":"2nd Floor, Sitara Techno Park, Canal Expy","websites":["codeyard.app","codeyard.co"],"emails":["sales@codeyard.app"],"phones":[{"label":"Phone (US)","value":"+1 307 204 7903"},{"label":"Phone (UK)","value":"+44 7519 183 154"}],"special":[],"notes":[]},
+  {"no":3,"name":"Attari Developers","slug":"attari-developers","category":"Web Dev / POS / Marketing","segment":"Business Software","rating":4.9,"reviews":214,"address":"05, Block A, Faisalabad","websites":["attaridevelopers.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},
+  {"no":51,"name":"Graphtick","slug":"graphtick","category":"Digital / Design Agency","segment":"Digital Marketing","rating":4.9,"reviews":158,"address":"Pearl City, Sargodha Rd, Canal Block Shadman Town","websites":["graphtick.com"],"emails":["Info@graphtick.com","studio@graphtick.com","graphtickfreelance@gmail.com"],"phones":[{"label":"Phone","value":"+92 314 4440340"},{"label":"Phone","value":"+92 325 0340340"}],"special":[],"notes":[]},
+  {"no":49,"name":"Search Berg Digital","slug":"search-berg-digital","category":"Digital Marketing Agency","segment":"Digital Marketing","rating":4.9,"reviews":48,"address":"W Canal Rd, Mansoorabad, Faisalabad","websites":["searchberg.com"],"emails":[],"phones":[{"label":"Phone (US Toll-Free)","value":"855-444-4777"},{"label":"Phone (Alternative)","value":"332-234-9404"}],"special":[],"notes":[]},
+  {"no":14,"name":"Webmicron","slug":"webmicron","category":"eCommerce & Web Development","segment":"Web Development","rating":4.9,"reviews":29,"address":"Office #76, Kohinoor One Plaza, Jaranwala Rd","websites":["webmicron.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},
+  {"no":31,"name":"Multi-Techno ERP Solutions","slug":"multi-techno-erp-solutions","category":"ERP Systems","segment":"Business Software","rating":4.9,"reviews":22,"address":"Office #100-101, 2nd Floor, Kohinoor 1, Hamayon Town","websites":["multi-techno.com"],"emails":[],"phones":[],"special":["Contact: Stealth Profile"],"notes":[]},
+  {"no":24,"name":"Dev House","slug":"dev-house","category":"iOS, Android & Custom Software","segment":"Web & Mobile Development","rating":4.9,"reviews":18,"address":"7th Floor, Burj ul Kuwait Plaza, Jaranwala Rd","websites":["devhouse.pk"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},
+  {"no":43,"name":"FNF Group","slug":"fnf-group","category":"eCommerce, Web & ERP","segment":"Business Software","rating":4.9,"reviews":10,"address":"P 390, Block G Gulistan Colony, Faisalabad","websites":["fnfgc.com","fnfgroup.pk"],"emails":["faizanpak356@gmail.com"],"phones":[{"label":"Phone","value":"0302 0010222"}],"special":[],"notes":[]},
+  {"no":55,"name":"ZAKZ Digital Marketing Agency","slug":"zakz-digital-marketing-agency","category":"Digital Marketing Agency","segment":"Digital Marketing","rating":4.9,"reviews":9,"address":"Sargodha Rd, Canal Block Shadman Town","websites":["zakzdigital.com"],"emails":[],"phones":[{"label":"Phone","value":"+92 320 840xxxx"}],"special":[],"notes":[]},
+  {"no":2,"name":"DIGITALSOFTS","slug":"digitalsofts","category":"Enterprise Software","segment":"Business Software","rating":4.8,"reviews":285,"address":"Sitara Techno Park, Canal Expy, People's Colony","websites":["digitalsofts.com"],"emails":["dc@digitalsofts.com","info@digitalsofts.com"],"phones":[{"label":"Phone (US)","value":"+1 508-776-6555"},{"label":"Phone (UK)","value":"+44 7446 448889"}],"special":[],"notes":[]},
+  {"no":8,"name":"TechloSet Solutions","slug":"techloset-solutions","category":"AI, Web & Mobile Dev","segment":"Emerging Tech","rating":4.8,"reviews":52,"address":"P681 W Canal Rd, Amin Town, Faisalabad","websites":["techloset.com"],"emails":[],"phones":[{"label":"Phone (Landline)","value":"+92 41 8750005"},{"label":"Phone (WhatsApp)","value":"+92 327 8750005"},{"label":"Phone (US)","value":"+1 (916) 822 7374"}],"special":[],"notes":[]},
+  {"no":46,"name":"WebTech Solutions","slug":"webtech-solutions","category":"SEO & Digital Marketing","segment":"Digital Marketing","rating":4.8,"reviews":32,"address":"Office #11, 2nd Floor, Kohinoor 1 Plaza, Jaranwala Rd","websites":["webtechsolution.org","webtechsolutions.pk"],"emails":["info@webtechsolution.org"],"phones":[],"special":[],"notes":[]},
+  {"no":50,"name":"Ranking Curve Digital Agency","slug":"ranking-curve-digital-agency","category":"Digital Marketing Agency","segment":"Digital Marketing","rating":4.8,"reviews":31,"address":"Centre Point Plaza, Kohinoor City","websites":["rankingcurve.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},
+  {"no":13,"name":"iTech Systems PVT. LTD","slug":"itech-systems-pvt-ltd","category":"Inventory, POS & Web","segment":"Business Software","rating":4.8,"reviews":29,"address":"2nd Floor, Mall of Faisalabad, Kashmir Bridge","websites":["visititech.com","itechsystems.com.pk"],"emails":["info@visititech.com"],"phones":[{"label":"Phone","value":"+92 41 5383600"}],"special":[],"notes":[]},
+  {"no":42,"name":"Smash Code","slug":"smash-code","category":"Web & App Development","segment":"Web & Mobile Development","rating":4.8,"reviews":15,"address":"Ghokaal Darbaar Street, Ghokhowal, Faisalabad","websites":["smashcode.dev"],"emails":["smashcode.dev@gmail.com"],"phones":[{"label":"Phone/WhatsApp","value":"+92 307 1991737"}],"special":[],"notes":[]},
+  {"no":16,"name":"Seerox","slug":"seerox","category":"Web Design & Development","segment":"Web Development","rating":4.7,"reviews":24,"address":"Sumble Chowk, Railway Crossing, Sanat Singh Rd, Hajjiabad","websites":["seerox.com"],"emails":["info@seerox.com"],"phones":[{"label":"Phone/WhatsApp","value":"+92 305-666-6220"}],"special":[],"notes":[]},
+  {"no":28,"name":"Elpha Tech IT Solutions","slug":"elpha-tech-it-solutions","category":"IT Solutions","segment":"Software Development","rating":4.7,"reviews":22,"address":"2nd Floor, Mall off People's Colony","websites":["elphatech.com"],"emails":[],"phones":[{"label":"Phone","value":"+92 309 5145216"}],"special":[],"notes":[]},
+  {"no":5,"name":"The Optimum Tech","slug":"the-optimum-tech","category":"Web, Software & Mobile Dev","segment":"Web & Mobile Development","rating":4.6,"reviews":114,"address":"1st Floor, Gourmet Bakers, 25-A Main Blvd, Batala Colony","websites":["theoptimumtech.com"],"emails":["optimumtechseo@gmail.com"],"phones":[{"label":"Phone (PK)","value":"+92 302 6650909"},{"label":"Phone (UK)","value":"+44 7393 458438"}],"special":[],"notes":[]},
+  {"no":6,"name":"Content Arcade (Pvt.) Ltd.","slug":"content-arcade-pvt-ltd","category":"iOS, Android & Web","segment":"Web & Mobile Development","rating":4.6,"reviews":96,"address":"Office #180-183, Regent Mall, D Ground, People's Colony","websites":["contentarcade.com"],"emails":[],"phones":[{"label":"Phone","value":"+92 41 8739015"}],"special":[],"notes":[]},
+  {"no":12,"name":"CGit Software House & Institute","slug":"cgit-software-house-institute","category":"Software Dev & Training","segment":"Emerging Tech","rating":4.6,"reviews":91,"address":"Hakeem Sultan Ahmad Dawoodi Rd, D Ground, People's Colony","websites":["cgit.pk"],"emails":["info@cgit.pk","inquiry@cgit.pk"],"phones":[{"label":"Phone/WhatsApp (PK)","value":"+92 322 6224202"},{"label":"Phone (US)","value":"+1 (224) 384-1657"}],"special":[],"notes":[]},
+  {"no":9,"name":"FISTA SOLUTIONS (Pvt.) Ltd.","slug":"fista-solutions-pvt-ltd","category":"MERN Stack, IoT, Web Dev","segment":"Emerging Tech","rating":4.6,"reviews":50,"address":"ST Plaza, 3rd Floor, Kohinoor City","websites":["fistasolutions.com"],"emails":["privacy@fista.dev","legal@fista.dev"],"phones":[],"special":[],"notes":[]},
+  {"no":21,"name":"AZM Technologies","slug":"azm-technologies","category":"Web Dev & Digital Marketing","segment":"Digital Marketing","rating":4.6,"reviews":27,"address":"Office 203, City Mall, D Block, People's Colony","websites":["azmtech.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},
+  {"no":19,"name":"DS Technologies (Pvt.) Limited","slug":"ds-technologies-pvt-limited","category":"Web, Mobile & Software Dev","segment":"Web & Mobile Development","rating":4.6,"reviews":25,"address":"P 12 Chandni Street, Shadman Colony, Muhammad Nagar","websites":["digitalsolutions.com.pk","dstechnologies.pk"],"emails":["info@digitalsolutions.com.pk","athar@digitalsolutions.com.pk"],"phones":[{"label":"Phone","value":"+92 321 6677993"}],"special":["Key Contact: Muhammad Athar Rasool"],"notes":[]},
+  {"no":27,"name":"PakITDev","slug":"pakitdev","category":"Web & Software Development","segment":"Web Development","rating":4.6,"reviews":19,"address":"Main Bazar 30 Feet, Nishatabad, Faisalabad","websites":["pakitdev.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},
+  {"no":29,"name":"Naxtech","slug":"naxtech","category":"Web & App Development","segment":"Web & Mobile Development","rating":4.6,"reviews":8,"address":"House 342, Block B Gulistan Colony, Faisalabad","websites":["naxtech.com"],"emails":["contact@naxtech.com"],"phones":[{"label":"Phone (UK)","value":"+44 (0)1189 481 977"}],"special":[],"notes":[]},
+  {"no":32,"name":"Journey Online Software House","slug":"journey-online-software-house","category":"Accounting & Travel Software","segment":"Business Software","rating":4.5,"reviews":39,"address":"Ground Floor, Majeed Plaza, E Canal Rd, Al-Hamra Town","websites":["journeyonline.pk"],"emails":["info@journeyonline.pk"],"phones":[{"label":"Phone","value":"+92 310 0007901"}],"special":[],"notes":[]},
+  {"no":30,"name":"Hive Technologies","slug":"hive-technologies","category":"Web Development & SEO","segment":"Digital Marketing","rating":4.5,"reviews":11,"address":"Office No. 105, Kohinoor Plaza, Jaranwala Rd","websites":["hivetechnologies.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":["Note: Distinct from Abu Dhabi/Canada profiles "]},
+  {"no":41,"name":"Haertech","slug":"haertech","category":"Software & Mobile Apps","segment":"Web & Mobile Development","rating":4.5,"reviews":2,"address":"2nd Floor, Gourmet Bakers, 25-A Main Blvd, Batala Colony","websites":["haertech.com"],"emails":[],"phones":[],"special":["Contact: Alternative channels on site"],"notes":[]},
+  {"no":26,"name":"AppHill","slug":"apphill","category":"Business & Accounting Software","segment":"Business Software","rating":4.4,"reviews":27,"address":"P-44, Gulshan E Rafiq, Faisalabad","websites":["apphillonline.com","apphill.com"],"emails":["info@apphill.pk","support@apphill.pk","queries@apphill.pk"],"phones":[{"label":"Phone","value":"+92 322 2322245"},{"label":"Phone","value":"+92 322 2292922"}],"special":[],"notes":[]},
+  {"no":11,"name":"Enzipe","slug":"enzipe","category":"Software & SEO Services","segment":"Digital Marketing","rating":4.3,"reviews":56,"address":"HR Tower, College Rd, Kohinoor City","websites":["enzipe.com"],"emails":["support@enzipe.com","engrahmadsattar@gmail.com"],"phones":[{"label":"Phone (PK)","value":"+92 315 4109935"},{"label":"Phone (PK)","value":"+92 307 4852662"},{"label":"Phone (UK)","value":"+44 7441 426417"}],"special":[],"notes":[]},
+  {"no":35,"name":"THREE ARROWS","slug":"three-arrows","category":"MERN Stack & Web Dev","segment":"Web Development","rating":4.1,"reviews":10,"address":"2nd Floor, Sitara Techno Park, E Canal Rd","websites":["threearrows.pk"],"emails":[],"phones":[],"special":["Contact: Specialized project channels"],"notes":["Note: Distinct from US electronics firm "]},
+  {"no":18,"name":"Smartan Solver Software House","slug":"smartan-solver-software-house","category":"POS, Robotics & IoT","segment":"Business Software","rating":4.0,"reviews":25,"address":"Susan Road, near UBL Bank, Block Z Madina Town","websites":["smartansolver.com"],"emails":[],"phones":[],"special":["Contact: Stealth Profile"],"notes":[]},
+  {"no":40,"name":"hi5 Corporation","slug":"hi5-corporation","category":"Software & Mobile Apps","segment":"Web & Mobile Development","rating":4.0,"reviews":1,"address":"Plot 343 D Ground, Block B People's Colony","websites":["hi5corp.com"],"emails":[],"phones":[],"special":["Contact: Stealth Profile"],"notes":[]},
+  {"no":33,"name":"IT Empire Software House","slug":"it-empire-software-house","category":"Android, iOS & Web","segment":"Web & Mobile Development","rating":3.9,"reviews":51,"address":"Software Technology Park, Canal Expy, People's Colony","websites":["itempire.net","itempire.com.pk"],"emails":[],"phones":[{"label":"Phone (PK)","value":"+92 3 111 222 783"},{"label":"Phone (Dubai)","value":"+971-55-398-6055"},{"label":"Phone (UK)","value":"+44 7588 799432"},{"label":"Phone (AUS)","value":"+61 407 348 558"}],"special":[],"notes":[]},
+  {"no":44,"name":"Soft Bridge","slug":"soft-bridge","category":"Cloud Business Software","segment":"Business Software","rating":3.8,"reviews":5,"address":"Office No 96, 2nd Floor, Kohinoor 1 Plaza, Jaranwala Rd","websites":["softbridge.pk","softbridge.com.pk"],"emails":["info@softbridge.pk"],"phones":[{"label":"Phone","value":"+92 300 6627772"},{"label":"Phone","value":"+92 300 866 1578"}],"special":["Key Contact: Rana Abid Hussain"],"notes":[]},
+  {"no":45,"name":"Expert Soft","slug":"expert-soft","category":"Web & Software Dev","segment":"Web Development","rating":3.7,"reviews":11,"address":"Chaudhary Arcade, Regency Rd, Faisalabad","websites":["expertsoft.pk"],"emails":[],"phones":[{"label":"Phone/WhatsApp","value":"+92 332 999 8805"},{"label":"Phone/WhatsApp","value":"+92 313 999 8805"}],"special":[],"notes":[]},
+  {"no":57,"name":"IT Solutions Pvt Ltd","slug":"it-solutions-pvt-ltd","category":"IT Solutions","segment":"Software Development","rating":3.0,"reviews":1,"address":"Lari Ada, Faisalabad","websites":[],"emails":[],"phones":[],"special":["Contact: Localized storefront storefront, no digital index"],"notes":["Note: Distinct from Okara/Kot Momin companies "]}
+];
 
 const segments = ["Digital Marketing", "Web & Mobile Development", "Business Software", "Software Development", "Web Development", "Emerging Tech"];
 
@@ -707,7 +686,6 @@ const segmentFilter = document.getElementById('segmentFilter');
 const ratingFilter = document.getElementById('ratingFilter');
 const sortBy = document.getElementById('sortBy');
 
-// Populate segment filter dropdown
 segments.forEach(name => {
   const option = document.createElement('option');
   option.value = name;
